@@ -97,7 +97,7 @@ I spent ~8 hours working on this project, largely due to my initial hesitance to
 
 I also relied heavily on the GitHub Copilot extension in VS Code due to this inexperience, and I have included the chat history in this package. I generally prefer to write code by hand, using AI as a supplement for ops script writing, data filtering, and IAC stack template parsing among other tasks. To deliver a thorough solution for this project within a reasonable amount of time, I found it necessary to have AI write most of the code.
 
-In my prompts I was as specific as possible, identified necessary code files as context, and questioned the agent's answers where I was unsure of their correctness. I am aware of AI's tendency to confidently provide incorrect guidance, and this skepticism allowed me to ensure the end result was the desired behavior.
+In my prompts I was as specific as possible, identified necessary code files as context, and questioned the agent's answers where I was unsure of their correctness. I am aware of AI's tendency to confidently provide incorrect guidance, and this skepticism allowed me to ensure the end result was the desired behavior. My transcripts with GitHub Copilot are available [here](./copilot_transcripts/).
 
 ## References
 - **Documentation**
